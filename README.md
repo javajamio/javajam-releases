@@ -4,16 +4,18 @@ There is no source code available in this repository.
 
 ## Spec Versions
 
-| Spec       | Version | Commit                                                                                                                                 |
-|------------|---------|----------------------------------------------------------------------------------------------------------------------------------------|
-| Grey Paper | 0.8.0   | [gavofyork/graypaper #07f041d](https://github.com/gavofyork/graypaper/tree/07f041dabd073f9018b418e9ee72e79dd2185401) + GP#559 + GP#563 |
-| JAM NP     | -       | [zdave-parity/jam-np #a96dc6b](https://github.com/zdave-parity/jam-np/tree/a96dc6b1870fd7e96d420d64470cb6e82c648864)                   |
-| Grandpa    | -       | [MattHalpinParity/jam-np #03df0db](https://github.com/MattHalpinParity/jam-np/tree/03df0dbd14dea41980423d7aab821924ddd79c74)           |
-| JIP-1      | -       | [polkadot-fellows/JIPs #14b55b8](https://github.com/polkadot-fellows/JIPs/tree/14b55b8135285c2239a5ada8a86337907bc17108)               |
-| JIP-2      | -       | [polkadot-fellows/JIPs #14b55b8](https://github.com/polkadot-fellows/JIPs/tree/14b55b8135285c2239a5ada8a86337907bc17108)               |
-| JIP-3      | -       | [polkadot-fellows/JIPs #14b55b8](https://github.com/polkadot-fellows/JIPs/tree/14b55b8135285c2239a5ada8a86337907bc17108)               |
-| JIP-4      | -       | [polkadot-fellows/JIPs #14b55b8](https://github.com/polkadot-fellows/JIPs/tree/14b55b8135285c2239a5ada8a86337907bc17108)               |
-| JIP-5      | -       | [polkadot-fellows/JIPs #14b55b8](https://github.com/polkadot-fellows/JIPs/tree/14b55b8135285c2239a5ada8a86337907bc17108)               |
+| Spec                     | Version                                                                                                                        |
+|--------------------------|--------------------------------------------------------------------------------------------------------------------------------|
+| Grey Paper               | [gavofyork/graypaper v0.8.1](https://github.com/gavofyork/graypaper/tree/v0.8.1)                                               |
+| JAM NP                   | [zdave-parity/jam-np #a96dc6b](https://github.com/zdave-parity/jam-np/tree/a96dc6b1870fd7e96d420d64470cb6e82c648864)           |
+| Grandpa                  | [MattHalpinParity/jam-np #dd742fb](https://github.com/MattHalpinParity/jam-np/commit/dd742fb53369df820c79d078cb1c71f1ea7e0f6b) |
+| JIP-1 (Debug message)    | [polkadot-fellows/JIPs #50f757e](https://github.com/polkadot-fellows/JIPs/commit/50f757e14621bdf3f6c4e3ab2d2ed71426a8f4b2)     |
+| JIP-2 (RPC)              | [polkadot-fellows/JIPs #1d2cfa4](https://github.com/polkadot-fellows/JIPs/commit/1d2cfa49d088af26214bd311c4dc6419faf67f08)     |
+| JIP-3 (Telemetry)        | [polkadot-fellows/JIPs #3b1749e](https://github.com/polkadot-fellows/JIPs/commit/3b1749e9fb5f588e930cc3ea98285c09c2c4d925)     |
+| JIP-4 (Chainspec)        | [polkadot-fellows/JIPs #cdef3de](https://github.com/polkadot-fellows/JIPs/commit/cdef3de0c717b2e6ed46a387da3e25af8bd5b9f4)     |
+| JIP-5 (Secret keys)      | [polkadot-fellows/JIPs #7048f79](https://github.com/polkadot-fellows/JIPs/commit/7048f79edf4f4eb8bfe6fb42e6bbf61900f44c65)     |
+| JIP-6 (Program metadata) | [polkadot-fellows/JIPs #aff0114](https://github.com/polkadot-fellows/JIPs/commit/aff01149fa53d686177d4651edf7bfe82d315255)     |
+| JIP-7 (State proofs)     | [polkadot-fellows/JIPs #1a2fd29](https://github.com/polkadot-fellows/JIPs/commit/1a2fd298d0cc2e79c7a80ef0d34ebca4e8038bad)     |
 
 # Prerequisites
 

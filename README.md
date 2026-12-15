@@ -6,7 +6,7 @@ There is no source code available in this repository.
 
 | Spec                     | Version                                                                                                                        |
 |--------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| Grey Paper               | [gavofyork/graypaper v0.8.1](https://github.com/gavofyork/graypaper/tree/v0.8.1)                                               |
+| Gray Paper               | [gavofyork/graypaper v0.8.1](https://github.com/gavofyork/graypaper/tree/v0.8.1)                                               |
 | JAM NP                   | [zdave-parity/jam-np #a96dc6b](https://github.com/zdave-parity/jam-np/tree/a96dc6b1870fd7e96d420d64470cb6e82c648864)           |
 | Grandpa                  | [MattHalpinParity/jam-np #dd742fb](https://github.com/MattHalpinParity/jam-np/commit/dd742fb53369df820c79d078cb1c71f1ea7e0f6b) |
 | JIP-1 (Debug message)    | [polkadot-fellows/JIPs #50f757e](https://github.com/polkadot-fellows/JIPs/commit/50f757e14621bdf3f6c4e3ab2d2ed71426a8f4b2)     |

@@ -75,7 +75,7 @@ Options:
   -l, --log-level <LOG_LEVEL>        Logging level [default: info]
   --peer-id <PEER_ID>                Peer ID of this node
   --telemetry <TELEMETRY>            IP and port of JAM Tart (Telemetry) [format: HOST:PORT]
-  --pvm-backend <PVM_BACKEND>        PVM override [values: interpreter, recompiler]
+  --pvm-backend <PVM_BACKEND>        PVM override [values: interpreter, recompiler] [default: recompiler]
   --finality-mode <FINALITY_MODE>    Finality mode [values: dummy, grandpa] [default: dummy]
   --listen-ip <LISTEN_IP>            IP to listen on [default: 0.0.0.0]
   --port <PORT>                      UDP port [default: 0]
